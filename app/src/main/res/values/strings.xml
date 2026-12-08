@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caller Insight</string>
+    <!-- States only what the app does today. Do not promise caller identification yet. -->
+    <string name="app_tagline">Call blocking and number notes, kept on this phone.</string>
+    <string name="settings_open">Settings</string>
+
+    <!-- Home screen -->
+    <string name="home_eyebrow">ON-DEVICE CALL SCREENING</string>
+    <string name="home_headline">Your calls, on your terms.</string>
+    <string name="home_subtitle">Block the numbers you choose and keep notes on this phone. Calls are allowed unless you block them.</string>
+    <string name="home_lookup_caption">NUMBER CHECK</string>
+    <string name="home_search_prompt">Enter a Pakistan number to see what this phone knows about it.</string>
+    <string name="home_protection_eyebrow">INCOMING CALLS</string>
+    <string name="home_recent_subtitle">Numbers you have searched on this device</string>
+    <string name="home_footer_note">Names come only from notes you save on this phone. No caller directory is connected.</string>
+
+    <!-- Call screening card. The status describes the real system role, not a promise of protection. -->
+    <string name="protection_title">Call screening</string>
+    <string name="protection_status_active">On</string>
+    <string name="protection_status_inactive">Off</string>
+    <string name="protection_status_unsupported">Unavailable</string>
+    <string name="protection_desc_active">Caller Insight receives incoming calls. Calls are allowed unless you turn on blocking in Settings. The app doesn\'t request internet access.</string>
+    <string name="protection_desc_inactive">Turn on call screening so Caller Insight can receive incoming calls and apply your blocklist. Android asks you to confirm.</string>
+    <string name="protection_desc_unsupported">Call screening needs Android 10 or newer.</string>
+    <string name="protection_enable">Turn on call screening</string>
+    <string name="protection_manage">Manage in system settings</string>
+    <string name="protection_unavailable">Call screening isn\'t available on this device.</string>
+
+    <!-- Blocklist entry on Home -->
+    <string name="blocklist_card_title">Blocklist</string>
+    <string name="blocklist_card_text">Numbers you save are blocked only when blocking is turned on in Settings.</string>
+
+    <!-- Number lookup card -->
+    <string name="lookup_title">Look up a number</string>
+    <string name="lookup_label">Phone number</string>
+    <string name="lookup_helper">Include +92 or start with 0. Pakistan numbers only for now.</string>
+    <string name="lookup_search">Search</string>
+    <string name="lookup_details">View details</string>
+    <string name="lookup_no_name">%1$s is a valid Pakistan number. No name is saved for it on this phone.</string>
+    <string name="lookup_known_as">“%1$s” is saved for %2$s on this phone.</string>
+
+    <!-- Validation messages, shared by Home and the blocklist -->
+    <string name="error_empty">Enter a phone number.</string>
+    <string name="error_invalid_characters">Use digits, spaces or dashes only.</string>
+    <string name="error_invalid_format">This number doesn\'t look valid.</string>
+    <string name="error_too_short">This number is too short.</string>
+    <string name="error_too_long">This number is too long.</string>
+    <string name="error_other_country">Only Pakistan (+92) numbers are supported for now.</string>
+
+    <!-- Recent lookups, stored on this device -->
+    <string name="recent_title">Recent lookups</string>
+    <string name="recent_clear">Clear</string>
+    <string name="recent_clear_description">Clear recent lookups</string>
+    <string name="recent_empty_title">No lookups yet</string>
+    <string name="recent_empty_text">Numbers you search will appear here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_helper">System follows your phone\'s light or dark setting.</string>
+    <string name="settings_blocking_section">Call blocking</string>
+    <string name="settings_blocking_title">Block numbers on my blocklist</string>
+    <string name="settings_blocking_on">When this is on, calls from numbers on your blocklist are rejected and kept in your call log. Other calls are allowed.</string>
+    <string name="settings_blocking_needs_role">Turn on call screening first. Blocking works only while Caller Insight holds the call screening role.</string>
+    <string name="settings_screening_title">Call screening</string>
+    <string name="settings_screening_status_active">Call screening is on.</string>
+    <string name="settings_screening_status_inactive">Call screening is off, so blocking has no effect.</string>
+    <string name="settings_screening_unsupported">Call screening needs Android 10 or newer.</string>
+    <string name="settings_data_title">Data on this phone</string>
+    <string name="settings_clear_history">Clear lookup history</string>
+    <string name="settings_clear_blocklist">Clear blocklist</string>
+    <string name="settings_clear_history_title">Clear lookup history?</string>
+    <string name="settings_clear_history_text">Recent lookups will be removed from this phone.</string>
+    <string name="settings_clear_blocklist_title">Clear the blocklist?</string>
+    <string name="settings_clear_blocklist_text">Every saved number and its name will be removed from this phone.</string>
+    <string name="settings_clear_confirm">Clear</string>
+    <string name="settings_cleared">Cleared.</string>
+    <string name="settings_privacy_title">Privacy</string>
+    <string name="settings_privacy_text">Your blocklist, lookup history and settings are stored only on this phone. Caller Insight doesn\'t request internet access.</string>
+    <string name="version_format">Version %1$s (%2$d)</string>
+    <string name="version_unknown">Version unknown</string>
+
+    <!-- Blocklist -->
+    <string name="blocklist_title">Blocklist</string>
+    <plurals name="blocklist_count">
+        <item quantity="one">%d saved number</item>
+        <item quantity="other">%d saved numbers</item>
+    </plurals>
+    <string name="blocklist_search_hint">Search numbers or names</string>
+    <string name="blocklist_add">Add number</string>
+    <string name="blocklist_add_title">Add a number</string>
+    <string name="blocklist_add_confirm">Add</string>
+    <string name="blocklist_helper">Pakistan numbers only.</string>
+    <string name="label_hint">Name (optional)</string>
+    <string name="number_hint">Phone number</string>
+    <string name="blocklist_added">Number added to your blocklist.</string>
+    <string name="blocklist_already">This number is already on your blocklist.</string>
+    <string name="blocklist_limit">Your blocklist holds up to 500 numbers. Remove one to add another.</string>
+    <string name="blocklist_removed">Number removed.</string>
+    <string name="blocklist_remove">Remove</string>
+    <string name="blocklist_remove_title">Remove this number?</string>
+    <string name="blocklist_remove_text">%1$s will no longer be on your blocklist.</string>
+    <string name="blocklist_clear_all">Clear all</string>
+    <string name="blocklist_clear_title">Clear the blocklist?</string>
+    <string name="blocklist_clear_text">Every saved number and its name will be removed from this phone.</string>
+    <string name="blocklist_clear_confirm">Clear</string>
+    <string name="blocklist_added_on">Added %1$s</string>
+    <string name="blocklist_no_label">No name saved</string>
+    <string name="blocklist_empty_title">No saved numbers yet</string>
+    <string name="blocklist_empty_text">Add a number you want to block. Blocking also needs to be turned on in Settings.</string>
+    <string name="blocklist_no_match_title">No matches</string>
+    <string name="blocklist_no_match_text">Try a different number or name.</string>
+
+    <!-- Caller details -->
+    <string name="details_title">Caller details</string>
+    <string name="details_no_name">No name saved on this phone</string>
+    <string name="details_blocking_title">Blocking</string>
+    <string name="details_block_off">Not blocked. Calls from this number are allowed.</string>
+    <string name="details_block_on">Blocked. Calls from this number are rejected and kept in your call log.</string>
+    <string name="details_block_saved_only">On your blocklist. Calls are rejected only when blocking is on and call screening is active.</string>
+    <string name="details_block">Block this number</string>
+    <string name="details_unblock">Unblock this number</string>
+    <string name="details_blocked">Number blocked.</string>
+    <string name="details_unblocked">Number unblocked.</string>
+    <string name="details_last_searched">Last searched %1$s</string>
+    <string name="details_invalid">This number can\'t be shown.</string>
+    <string name="details_actions_title">Actions</string>
+    <string name="details_dial">Open dialer</string>
+    <string name="details_no_dialer">No phone app is available to open.</string>
+    <string name="details_copy">Copy number</string>
+    <string name="details_copied">Number copied.</string>
+
+    <!-- Where a name or status came from. Each label states the real source. -->
+    <string name="source_verified_label">Verified</string>
+    <string name="source_verified_text">Confirmed by a verification service.</string>
+    <string name="source_local_label">Saved on this phone</string>
+    <string name="source_local_text">You saved this name on this phone. Caller Insight did not check it with any other source.</string>
+    <string name="source_remote_label">Remote lookup</string>
+    <string name="source_remote_text">Returned by a connected lookup service.</string>
+    <string name="source_unverified_label">Unverified</string>
+    <string name="source_unverified_text">A source reported this name, but it has not been verified.</string>
+    <string name="source_unknown_label">No information</string>
+    <string name="source_unknown_text">No name is saved for this number on this phone, and no caller directory is connected. Caller Insight can\'t tell who is calling.</string>
+    <string name="source_restricted_label">Hidden number</string>
+    <string name="source_restricted_text">The caller hid their number, so there is nothing to look up.</string>
+</resources>

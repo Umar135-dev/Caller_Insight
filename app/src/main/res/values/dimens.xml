@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spacing, radii and sizes. Layouts should use these instead of literal dp values. -->
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+
+    <!-- Screen edges -->
+    <dimen name="screen_gutter">20dp</dimen>
+
+    <!-- Corner radii -->
+    <dimen name="radius_hero">26dp</dimen>
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_control">14dp</dimen>
+    <dimen name="radius_chip">12dp</dimen>
+
+    <!-- Borders -->
+    <dimen name="stroke_hairline">1dp</dimen>
+
+    <!-- Sizes -->
+    <dimen name="logo_size">48dp</dimen>
+    <dimen name="icon_box_size">48dp</dimen>
+    <dimen name="icon_glyph_size">26dp</dimen>
+    <dimen name="hero_orb_size">72dp</dimen>
+    <dimen name="hero_orb_icon">36dp</dimen>
+    <dimen name="empty_icon_size">64dp</dimen>
+    <dimen name="empty_glyph_size">30dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- Space kept below scrolling lists so the floating add button never covers the last row -->
+    <dimen name="fab_clearance">96dp</dimen>
+</resources>

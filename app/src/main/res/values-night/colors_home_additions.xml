@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Dark-mode Home colours. The hero panel stays the same brand colour, so its text tokens match
+    the light values. Only the surfaces behind the empty and protection icons change.
+-->
+<resources>
+    <color name="ci_home_hero_start">#145C54</color>
+    <color name="ci_home_hero_end">#0B242B</color>
+    <color name="ci_home_eyebrow_surface">#245D54</color>
+    <color name="ci_home_eyebrow_text">#C6F4E6</color>
+    <color name="ci_home_hero_orb">#2B786B</color>
+    <color name="ci_home_hero_orb_stroke">#5A9E8F</color>
+    <color name="ci_on_hero">#FFFFFF</color>
+    <color name="ci_on_hero_secondary">#D1E3E2</color>
+    <color name="ci_on_hero_icon">#D9FFF2</color>
+    <color name="ci_home_protection_surface">#18352F</color>
+    <color name="ci_home_empty_surface">#1B302C</color>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Dark palette. Same token names as values/colors.xml.
+    Deep navy #0B1220 background, dark surface #111C2E, secondary surface #172638,
+    with mint #45C6AA as the primary accent.
+-->
+<resources>
+    <!-- Brand and primary actions -->
+    <color name="ci_primary">#45C6AA</color>
+    <color name="ci_on_primary">#04221D</color>
+    <color name="ci_primary_container">#0F3D37</color>
+    <color name="ci_on_primary_container">#B9F1E3</color>
+
+    <color name="ci_secondary">#8FD3C6</color>
+    <color name="ci_on_secondary">#0B2B27</color>
+    <color name="ci_secondary_container">#1B3B37</color>
+    <color name="ci_on_secondary_container">#CBEEE8</color>
+
+    <!-- Warnings, for example call screening that is switched off -->
+    <color name="ci_warning">#FBBF24</color>
+    <color name="ci_on_warning">#2A1B02</color>
+    <color name="ci_warning_container">#3D2A08</color>
+    <color name="ci_on_warning_container">#FDE7A6</color>
+
+    <!-- Errors and blocked numbers -->
+    <color name="ci_error">#FDA29B</color>
+    <color name="ci_on_error">#3B0A06</color>
+    <color name="ci_error_container">#5C1D17</color>
+    <color name="ci_on_error_container">#FECDCA</color>
+
+    <!-- Surfaces: page background, then cards, then nested containers -->
+    <color name="ci_background">#0B1220</color>
+    <color name="ci_on_background">#E6ECF5</color>
+    <color name="ci_surface">#0B1220</color>
+    <color name="ci_surface_lowest">#111C2E</color>
+    <color name="ci_surface_low">#0F192A</color>
+    <color name="ci_surface_container">#172638</color>
+    <color name="ci_surface_high">#1E3047</color>
+    <color name="ci_surface_highest">#243A55</color>
+    <color name="ci_surface_variant">#1E3047</color>
+    <color name="ci_on_surface">#E6ECF5</color>
+    <color name="ci_on_surface_variant">#A9B6C8</color>
+
+    <!-- Borders and dividers -->
+    <color name="ci_outline">#5B6B82</color>
+    <color name="ci_outline_variant">#263650</color>
+</resources>

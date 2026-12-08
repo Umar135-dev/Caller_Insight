@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Motion tokens in milliseconds. Keep simple transitions between 150 and 250 ms. -->
+<resources>
+    <integer name="motion_short_ms">150</integer>
+    <integer name="motion_medium_ms">220</integer>
+</resources>

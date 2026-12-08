@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Light palette. Every name here must also exist in values-night/colors.xml, so the
+    theme and all R.color references resolve in both modes.
+    Brand: deep teal #0F766E, mint #45C6AA, soft white #F6F8FC.
+-->
+<resources>
+    <!-- Brand and primary actions -->
+    <color name="ci_primary">#0F766E</color>
+    <color name="ci_on_primary">#FFFFFF</color>
+    <color name="ci_primary_container">#CCF2E8</color>
+    <color name="ci_on_primary_container">#053B36</color>
+
+    <color name="ci_secondary">#2F6F68</color>
+    <color name="ci_on_secondary">#FFFFFF</color>
+    <color name="ci_secondary_container">#DCEFEC</color>
+    <color name="ci_on_secondary_container">#0E3A36</color>
+
+    <!-- Warnings, for example call screening that is switched off -->
+    <color name="ci_warning">#B45309</color>
+    <color name="ci_on_warning">#FFFFFF</color>
+    <color name="ci_warning_container">#FEF3C7</color>
+    <color name="ci_on_warning_container">#78350F</color>
+
+    <!-- Errors and blocked numbers -->
+    <color name="ci_error">#B42318</color>
+    <color name="ci_on_error">#FFFFFF</color>
+    <color name="ci_error_container">#FEE4E2</color>
+    <color name="ci_on_error_container">#7A271A</color>
+
+    <!-- Surfaces: page background, then cards, then nested containers -->
+    <color name="ci_background">#F6F8FC</color>
+    <color name="ci_on_background">#111827</color>
+    <color name="ci_surface">#F6F8FC</color>
+    <color name="ci_surface_lowest">#FFFFFF</color>
+    <color name="ci_surface_low">#FAFBFD</color>
+    <color name="ci_surface_container">#F2F5F9</color>
+    <color name="ci_surface_high">#E9EEF5</color>
+    <color name="ci_surface_highest">#E1E8F1</color>
+    <color name="ci_surface_variant">#E9EEF5</color>
+    <color name="ci_on_surface">#111827</color>
+    <color name="ci_on_surface_variant">#475467</color>
+
+    <!-- Borders. The input outline must reach 3:1 against the card (WCAG 1.4.11). -->
+    <color name="ci_outline">#7C8596</color>
+    <color name="ci_outline_variant">#E4E7EC</color>
+</resources>

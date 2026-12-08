@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Home screen colours. The hero panel is a fixed brand colour in both themes, so its text
+    tokens are chosen to stay readable on it. Same token names as values-night/colors_home_additions.xml.
+-->
+<resources>
+    <color name="ci_home_hero_start">#145C54</color>
+    <color name="ci_home_hero_end">#0B242B</color>
+    <color name="ci_home_eyebrow_surface">#245D54</color>
+    <color name="ci_home_eyebrow_text">#C6F4E6</color>
+    <color name="ci_home_hero_orb">#2B786B</color>
+    <color name="ci_home_hero_orb_stroke">#5A9E8F</color>
+    <color name="ci_on_hero">#FFFFFF</color>
+    <color name="ci_on_hero_secondary">#D1E3E2</color>
+    <color name="ci_on_hero_icon">#D9FFF2</color>
+    <color name="ci_home_protection_surface">#E4F2EE</color>
+    <color name="ci_home_empty_surface">#EAF3F0</color>
+</resources>

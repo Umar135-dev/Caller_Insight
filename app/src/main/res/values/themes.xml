@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    One theme for both modes. Each semantic colour is a token from colors.xml, and
+    values-night/colors.xml supplies the dark values, so no separate night theme is needed.
+    Light, Dark and System follow AppCompat's DayNight behaviour.
+-->
+<resources>
+    <style name="Base.Theme.CallerInsight" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ci_primary</item>
+        <item name="colorOnPrimary">@color/ci_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ci_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ci_on_primary_container</item>
+
+        <item name="colorSecondary">@color/ci_secondary</item>
+        <item name="colorOnSecondary">@color/ci_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/ci_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ci_on_secondary_container</item>
+
+        <item name="colorError">@color/ci_error</item>
+        <item name="colorOnError">@color/ci_on_error</item>
+        <item name="colorErrorContainer">@color/ci_error_container</item>
+        <item name="colorOnErrorContainer">@color/ci_on_error_container</item>
+
+        <item name="android:colorBackground">@color/ci_background</item>
+        <item name="android:windowBackground">@color/ci_background</item>
+        <item name="colorOnBackground">@color/ci_on_background</item>
+        <item name="colorSurface">@color/ci_surface</item>
+        <item name="colorOnSurface">@color/ci_on_surface</item>
+        <item name="colorSurfaceVariant">@color/ci_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/ci_on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/ci_surface_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/ci_surface_low</item>
+        <item name="colorSurfaceContainer">@color/ci_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/ci_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/ci_surface_highest</item>
+
+        <item name="colorOutline">@color/ci_outline</item>
+        <item name="colorOutlineVariant">@color/ci_outline_variant</item>
+
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.CallerInsight.HeadlineSmall</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.CallerInsight.TitleMedium</item>
+    </style>
+
+    <style name="Theme.CallerInsight" parent="Base.Theme.CallerInsight" />
+</resources>

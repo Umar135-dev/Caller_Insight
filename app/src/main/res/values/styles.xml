@@ -1,0 +1,23 @@
+<resources>
+    <!--  Typography: sans-serif-medium gives headings a clear weight without extra font files.  -->
+    <style name="TextAppearance.CallerInsight.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.CallerInsight.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <!--  Cards: filled surface, hairline border, no elevation shadow.  -->
+    <style name="Widget.CallerInsight.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLowest</item>
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">@dimen/stroke_hairline</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+    </style>
+    <!--  Section headings on the Settings and details screens. The explicit parent is required:
+             without it, AAPT assumes the parent is Widget.CallerInsight, which does not exist.  -->
+    <style name="Widget.CallerInsight.SectionTitle" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
